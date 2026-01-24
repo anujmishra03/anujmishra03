@@ -15,7 +15,7 @@ Currently working on AI-powered applications and improving developer tools.
 🧠 Currently exploring WebSockets, JWT, OAuth, and scalable backend architectures  
 💬 Ask me about Full Stack Development, APIs, or Open Source Contributions  
 🛠 I use Neovim, Linux (WSL), Docker, Git, Bash, and Postman  
-📫 Reach me at: [anujmishra03@gmail.com](mailto:anujmishra03@gmail.com)
+📫 Reach me at: [anujmishra2038@gmail.com](mailto:anujmishra2038@gmail.com)
 
 ---
 
