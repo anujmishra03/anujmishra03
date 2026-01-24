@@ -20,9 +20,9 @@ Currently working on AI-powered applications and improving developer tools.
 ---
 
 ## 🔥 GitHub Stats
-![Anuj's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuj-mishra-680042295&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anuj-mishra-680042295&layout=compact&theme=radical)  
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=anuj-mishra-680042295&theme=react-dark)
+![Anuj's GitHub stats](https://github-readme-stats.vercel.app/api?username=anujmishra03&show_icons=true&theme=radical)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anujmishra03&layout=compact&theme=radical)  
+![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=anujmishra03&theme=react-dark)
 
 ---
 
