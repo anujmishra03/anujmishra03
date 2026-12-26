@@ -50,16 +50,6 @@ Contributing to real-world codebases through bug fixes, developer tooling, docum
 
 [PR #30135 — Merged](https://github.com/calcom/cal.com/pull/30135)
 
-### Google Gemini CLI
-**TypeScript · Node.js · Testing**
-
-- Improved MCP tool filtering through `--include-tools` and `--exclude-tools`.
-- Added regression tests covering argument handling and transport scenarios.
-- Addressed automated code-review feedback.
-
-[PR #30332 — Submitted, awaiting review](https://github.com/google-gemini/gemini-cli/pull/30332)
-
----
 
 ## Selected Projects
 
@@ -112,17 +102,6 @@ A secure file management backend with cloud storage integration and user-scoped 
 
 [GitHub Repository](https://github.com/anujmishra03/auto-pr-cli)
 
-### 5. Nutri Bud — AI Nutrition Assistant
-**Next.js · TypeScript · Supabase · Groq LLM**
-
-- Built a full-stack nutrition application for meal tracking and personalized diet insights.
-- Integrated Supabase authentication and database services.
-- Implemented AI-generated diet plans with PDF export functionality.
-
-[GitHub Repository](https://github.com/anujmishra03/AI-nutribud)
-
----
-
 ## Achievements
 
 - **Hacknovate 7.0 Winner** — Built VITAL, an AI-powered healthcare assistant.
@@ -138,19 +117,5 @@ A secure file management backend with cloud storage integration and user-scoped 
 B.Tech in Computer Science and Engineering  
 September 2023 – August 2027
 
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anujmishra03&show_icons=true&hide_border=true&theme=transparent" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anujmishra03&layout=compact&hide_border=true&theme=transparent" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anujmishra03&theme=github-compact&hide_border=true" width="100%" />
-</p>
-
----
 
 *Interested in backend engineering, distributed systems, developer tooling, and building software that solves real-world problems.*
